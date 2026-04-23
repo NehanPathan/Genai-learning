@@ -1,0 +1,8 @@
+services:
+  valkey:
+    image: valkey/valkey:latest
+    ports:
+      - 6379:6379
+
+# command for windows: rq worker --url redis://localhost:6379 --worker-class rq.SimpleWorker
+# Don't forgot to run docker of rag folder where vector db present and then run the worker in this folder.
