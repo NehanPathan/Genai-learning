@@ -1,8 +1,8 @@
 from neo4j import GraphDatabase
 
-uri = "neo4j+ssc://6e6db856.databases.neo4j.io"  # 'ssc' = self-signed cert, skips strict verification
+uri = "Add_your_neo4j_URI"  # 'ssc' = self-signed cert, skips strict verification
 username = "neo4j"
-password = "rm9taY12uuz_bLSYLA5xqdFdy2lZwsCTfR8dq8dBXBs"
+password = "Add_your_ne04j_password"
 
 driver = GraphDatabase.driver(uri, auth=(username, password))
 with driver.session() as session:
