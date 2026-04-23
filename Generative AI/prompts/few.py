@@ -5,8 +5,8 @@ from openai import OpenAI
 # load_dotenv()
 
 client = OpenAI(
-    api_key="AIzaSyA_aK2Mu2RFYTpMz8_Grhk2M4vrPsqG6_A",
-    base_url="https://generativelanguage.googleapis.com/v1beta/"
+    api_key="your_api_key_here",
+    base_url="https://generativelanguage.googleapis.com/v1beta/",
 )
 
 # Few Shot Prompting : Providing the model with a few examples to guide its response.
@@ -46,7 +46,7 @@ response = client.chat.completions.create(
         {"role": "system", "content": SYSTEM_PROMPT},
         # {"role": "user", "content": "Hey, Can you write python related code for DFS?"},
         {"role": "user", "content": "Hey, Can you suggest me some good food?"},
-    ]
+    ],
 )
 print(response.choices[0].message.content)
 # Few Shot Prompting: The model is provided with a system prompt and a user query, similar to Zero Shot, but typically would include a few examples to help guide the response.

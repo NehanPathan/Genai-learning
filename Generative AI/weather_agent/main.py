@@ -5,7 +5,7 @@ import requests
 # load_dotenv()
 
 client = OpenAI(
-    api_key="AIzaSyALJrxylpUIw_e-Zy3byo5anjyx_cLXHmA",
+    api_key="your_api_key_here",
     base_url="https://generativelanguage.googleapis.com/v1beta/",
 )
 
